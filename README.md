@@ -1,12 +1,12 @@
-<div align="center">
-  <img src="assets/launcher.png" alt="Meshmesh" width="320">
-</div>
+<p align="center"><img src="assets/icon.png" alt="Meshmesh" width="128"></p>
 
 <h1 align="center">مشمش · Meshmesh</h1>
 
 <p align="center"><b>مشغل موسيقى أوفلاين بالكامل: بتحط أغانيك من جهازك، وهو يرتبها ويشغّلها — من غير نت، من غير حساب، من غير إعلانات.</b></p>
 
 <p align="center"><code>الإصدار 2.0</code> · <code>267 ك.ب</code> · <code>أندرويد</code> · <code>رخصة MIT</code></p>
+
+<p align="center"><a href="../../releases/latest"><b>⬇ نزّل الـ APK</b></a></p>
 
 ---
 
@@ -25,8 +25,8 @@
 
 <table>
 <tr>
-<td align="center"><img src="assets/launcher.png" width="220" alt="أيقونة مشمش"><br><sub>الأيقونة</sub></td>
-<td align="center"><img src="assets/icon-sheet.png" width="320" alt="الأيقونة بأحجام مختلفة"><br><sub>الأيقونة على خلفية غامقة وفاتحة، وبأحجام صغيرة</sub></td>
+<td align="center"><img src="assets/launcher.png" width="240" alt="أيقونة مشمش على شاشة الجهاز"><br><sub>الأيقونة على شاشة الجهاز</sub></td>
+<td align="center"><img src="assets/icon-sheet.png" width="360" alt="الأيقونة على خلفية غامقة وفاتحة وبأحجام صغيرة"><br><sub>الأيقونة على خلفية غامقة وفاتحة، وبأحجام صغيرة</sub></td>
 </tr>
 </table>
 
@@ -64,6 +64,8 @@
 ### Meshmesh — a small, fully offline, Arabic-first music player for Android
 
 **Point it at your own audio files. It sorts them, plays them, and never asks for an account or an internet connection.**
+
+[**⬇ Download the APK**](../../releases/latest)
 
 - **100% offline.** No server, no sign-up, no ads, no tracking. It reads the audio files already on your phone.
 - **Your library sorts itself.** Albums, artists, recently added, most played, recently played.
