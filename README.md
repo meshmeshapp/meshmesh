@@ -25,7 +25,7 @@
 
 <table>
 <tr>
-<td align="center"><img src="assets/launcher.png" width="240" alt="أيقونة مشمش على شاشة الجهاز"><br><sub>الأيقونة على شاشة الجهاز</sub></td>
+<td align="center"><img src="assets/launcher.png" width="240" alt="أيقونة مشمش على شاشة الجهاز"><br><sub>الأيقونة</sub></td>
 <td align="center"><img src="assets/icon-sheet.png" width="360" alt="الأيقونة على خلفية غامقة وفاتحة وبأحجام صغيرة"><br><sub>الأيقونة على خلفية غامقة وفاتحة، وبأحجام صغيرة</sub></td>
 </tr>
 </table>
